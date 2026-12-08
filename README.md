@@ -1,7 +1,6 @@
-
 <div align="center">
 
-<img width="736" height="229" alt="Tak berjudul866_20260905125001" src="https://github.com/user-attachments/assets/2a9c57cd-8f59-406e-a574-720c95456fd3" />
+<img width="1886" height="586" alt="Tak berjudul899_20261208164434" src="https://github.com/user-attachments/assets/0617331a-1072-4eba-87a9-ada58443720c" />
 
 
 ![](https://komarev.com/ghpvc/?username=cybermiyano&color=grey&label=݁Ი𐑼⋆%20Paws)
@@ -12,7 +11,7 @@
 
  [rentry](https://rentry.co/thesilverarrows) 𓏵 [ata](https://hamberg.atabook.org/) 𓏵 [guns.lol](https://guns.lol/equalmachinery) 𓏵 [straw](https://cyberrosberg.straw.page/)
 
-<img width="736" height="230" alt="Tak berjudul866_20260905125647" src="https://github.com/user-attachments/assets/5de57864-9f47-4904-b899-da61c8de4f7a" />
+<img width="1886" height="586" alt="Tak berjudul899_20261208164450" src="https://github.com/user-attachments/assets/90f5e71e-e26c-4de1-9bab-d0c0a5b9169c" />
 
 
 </div>
