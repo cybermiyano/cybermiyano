@@ -6,7 +6,7 @@
 ![](https://komarev.com/ghpvc/?username=cybermiyano&color=grey&label=݁Ი𐑼⋆%20Paws)
 
 
-<img width="1887" height="1456" alt="Tak berjudul899_20261208163943" src="https://github.com/user-attachments/assets/38f2e174-2fac-4f87-b912-77363e8fc417" />
+<img width="1887" height="1456" alt="Tak berjudul899_20261209144352" src="https://github.com/user-attachments/assets/28e5039a-89be-4175-a8ef-699738a05b49" />
 
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=3500&pause=500&color=FFFFFF&center=true&vCenter=true&width=435&lines=Let+me+take+you+down;'Cause+i'm+going+to+strawberry+fields;Nothing+is+real;And+nothing+to+get+hung+about;Strawberry+fields+forever" alt="Typing SVG" /></a>
